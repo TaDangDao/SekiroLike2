@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e4d2f9647b1fbd4aac6ad408ba48362, type: 3}
+  m_Name: DuelPresentation
+  m_EditorClassIdentifier: 
+  victoryTitle: "Th\u1EAFng tr\u1EADn"
+  defeatTitle: "Th\u1EA5t b\u1EA1i"
+  practiceVictoryTitle: "Th\u1EAFng tr\u1EADn t\u1EADp"
+  practiceDefeatTitle: "Thua tr\u1EADn t\u1EADp"
+  victoryLine: "\u0110\xE3 h\u1EA1 {boss}   \xB7   Chi\u1EBFm l\u0129nh v\xF9ng \u0111\u1EA5t"
+  defeatLine: "{boss} v\u1EABn gi\u1EEF th\xE0nh   \xB7   Tr\u1EDF v\u1EC1 s\xE2n
+    luy\u1EC7n"
+  practiceLine: "\u0110\u1EA5u t\u1EADp v\u1EDBi {boss}   \xB7   Tr\u1EDF v\u1EC1
+    s\xE2n luy\u1EC7n"
+  victoryColor: {r: 1, g: 0.83137256, b: 0.4862745, a: 1}
+  defeatColor: {r: 1, g: 0.4627451, b: 0.35686275, a: 1}
+  introSeconds: 5.6
+  resultSeconds: 4.2
+  volume: 0.65
+  entrance: {fileID: 8300000, guid: 137748d4af30bfb428be851cc1d43803, type: 3}
+  victory: {fileID: 8300000, guid: a93403e6d0b7f1c4ea2af8cd454ccb5a, type: 3}
+  defeat: {fileID: 8300000, guid: e3c1415e65aca394e89b5da89e23fd3a, type: 3}
+  introductions:
+  - region: iron_gate
+    rank: "Tr\u1EA5n th\u1EE7 Thi\u1EBFt M\xF4n"
+    line: "Mu\u1ED1n qua c\u1ED5ng n\xE0y, h\xE3y b\u01B0\u1EDBc qua ta."
+  - region: storm_highlands
+    rank: "Th\u01B0\u01A1ng th\xE1nh cao nguy\xEAn"
+    line: "Nghe \u0111i. S\u1EA5m \u0111ang g\u1ECDi t\xEAn ng\u01B0\u01A1i."
+  - region: frost_pass
+    rank: "H\u1ED9 ph\xE1p \u0111\xE8o tuy\u1EBFt"
+    line: "Tuy\u1EBFt s\u1EBD ph\u1EE7 k\xEDn d\u1EA5u ch\xE2n ng\u01B0\u01A1i."
+  - region: western_forest
+    rank: "Song \u1EA3nh r\u1EEBng T\xE2y"
+    line: "\u0110\u1EEBng tin chi\u1EBFc b\xF3ng d\u01B0\u1EDBi ch\xE2n m\xECnh."
+  - region: desert_march
+    rank: "Ch\xFAa t\u1EC3 c\xE1t \u0111\u1ECF"
+    line: "Gi\xF3 c\xE1t s\u1EBD l\xE0m ch\u1EE9ng cho tr\u1EADn n\xE0y."
+  - region: eastern_shoals
+    rank: "Th\u1EA7n ti\u1EC5n b\u1EDD \u0110\xF4ng"
+    line: "Th\u1EE7y tri\u1EC1u \u0111\xE3 ch\u1EB7n \u0111\u01B0\u1EDDng lui c\u1EE7a
+      ng\u01B0\u01A1i."
+  - region: southern_coast
+    rank: "Ph\xE1p s\u01B0 bi\u1EC3n Nam"
+    line: "Ta \u0111\xE3 th\u1EA5y h\u1ED3i k\u1EBFt trong ng\u1ECDn s\xF3ng."
+  roles:
+  - controller: {fileID: 9100000, guid: 6e0f6cd61bbd62b4496cd8200e3b5df2, type: 2}
+    challenge: {fileID: 1827226128182048838, guid: 56319bd1395cda043a889cec188c242f, type: 3}
+    victory: {fileID: 1827226128182048838, guid: 03bef14f938475e429e87b9e986bc32c, type: 3}
+  - controller: {fileID: 9100000, guid: f349f5ebc5cbf3b48b4a5a29c05b3701, type: 2}
+    challenge: {fileID: 1827226128182048838, guid: 8fca9cd40630f1c4aa14bc4ee0297c31, type: 3}
+    victory: {fileID: 1827226128182048838, guid: b20368156d5f39d488eaef067b037f88, type: 3}
+  - controller: {fileID: 9100000, guid: ae5d4975f4be7454387ae297ffb0b8fc, type: 2}
+    challenge: {fileID: 1827226128182048838, guid: 6e5fcdba9bbc297478a92a8f0f3a7413, type: 3}
+    victory: {fileID: 1827226128182048838, guid: 5a5da45036000864e9c4ab503294a824, type: 3}
+  - controller: {fileID: 9100000, guid: 6e8721ab6ea61de4e8abf5e6b39ca2c9, type: 2}
+    challenge: {fileID: 1827226128182048838, guid: 8b7cf64b04aa0ad48bb21c5ae560b716, type: 3}
+    victory: {fileID: 1827226128182048838, guid: 4915e8d70f886b542bf9d28b52b086c7, type: 3}
+  - controller: {fileID: 9100000, guid: fac2ba15189235a43abc656dc2361667, type: 2}
+    challenge: {fileID: 1827226128182048838, guid: 35cd5c32b751cf74889f214924b2b31b, type: 3}
+    victory: {fileID: 1827226128182048838, guid: c30a39885afd285409e96018ca99f69f, type: 3}
+  - controller: {fileID: 9100000, guid: 5238118a0b5b2ae49882b59c65d3cf56, type: 2}
+    challenge: {fileID: 1827226128182048838, guid: 2cbfb91b1abca664087cac1492c5e223, type: 3}
+    victory: {fileID: 1827226128182048838, guid: f8e3ccf20d4f8ab4fba19fa0469d4b4d, type: 3}
+  - controller: {fileID: 9100000, guid: 2a40bf87ee851014dafe75f5034443f0, type: 2}
+    challenge: {fileID: 1827226128182048838, guid: d89a677ec3ed468409cd38eee9e91df2, type: 3}
+    victory: {fileID: 1827226128182048838, guid: 899dc30807560a349acff00a88b5193d, type: 3}

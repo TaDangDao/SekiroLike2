@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11c9891f534db7d4c99bbbcd631b291b, type: 3}
+  m_Name: BLD_Barracks
+  m_EditorClassIdentifier: 
+  buildingId: barracks
+  displayName: Ashigaru Barracks
+  kind: 1
+  levels:
+  - displayName: Barracks I
+    upgradeCost: []
+    upgradeDuration: 0
+    maxHealth: 300
+    productionPerMinute: []
+    trainingSpeedMultiplier: 1
+    towerDamage: 0
+    towerRange: 0
+    towerCooldown: 1
+    populationBonus: 0
+  - displayName: Barracks II
+    upgradeCost:
+    - kind: 0
+      amount: 140
+    - kind: 1
+      amount: 180
+    - kind: 2
+      amount: 60
+    - kind: 3
+      amount: 80
+    upgradeDuration: 7
+    maxHealth: 460
+    productionPerMinute: []
+    trainingSpeedMultiplier: 1.35
+    towerDamage: 0
+    towerRange: 0
+    towerCooldown: 1
+    populationBonus: 0
+  - displayName: Barracks III
+    upgradeCost:
+    - kind: 0
+      amount: 260
+    - kind: 1
+      amount: 300
+    - kind: 2
+      amount: 120
+    - kind: 3
+      amount: 160
+    upgradeDuration: 10
+    maxHealth: 650
+    productionPerMinute: []
+    trainingSpeedMultiplier: 1.75
+    towerDamage: 0
+    towerRange: 0
+    towerCooldown: 1
+    populationBonus: 0

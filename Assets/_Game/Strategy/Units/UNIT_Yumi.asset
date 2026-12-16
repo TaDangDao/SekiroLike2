@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c64d68a374672fe468dac1fb99cd4ebc, type: 3}
+  m_Name: UNIT_Yumi
+  m_EditorClassIdentifier: 
+  unitId: yumi
+  displayName: "Cung Th\u1EE7"
+  role: 2
+  shortLabel: Cung
+  prefab: {fileID: 3867294723731027659, guid: 4650d8d31164ae242be679174da389a5, type: 3}
+  trainingCost:
+  - kind: 2
+    amount: 40
+  - kind: 0
+    amount: 35
+  - kind: 1
+    amount: 30
+  trainingDuration: 4.5
+  maxHealth: 54
+  moveSpeed: 3.7
+  attackDamage: 12
+  postureDamage: 8
+  attackRange: 11.5
+  attackCooldown: 1.25
+  windupTime: 0.28
+  detectionRange: 13
+  populationCost: 1
+  isRanged: 1
+  projectileSpeed: 22
+  blockChance: 0
+  structureDamageMultiplier: 0.85
+  badgeColor: {r: 0.36, g: 0.84, b: 0.72, a: 1}

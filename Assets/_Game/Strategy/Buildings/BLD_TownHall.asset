@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11c9891f534db7d4c99bbbcd631b291b, type: 3}
+  m_Name: BLD_TownHall
+  m_EditorClassIdentifier: 
+  buildingId: town_hall
+  displayName: Town Hall
+  kind: 0
+  levels:
+  - displayName: Hall I
+    upgradeCost: []
+    upgradeDuration: 0
+    maxHealth: 350
+    productionPerMinute:
+    - kind: 0
+      amount: 18
+    - kind: 1
+      amount: 8
+    trainingSpeedMultiplier: 1
+    towerDamage: 0
+    towerRange: 0
+    towerCooldown: 1
+    populationBonus: 6
+  - displayName: Hall II
+    upgradeCost:
+    - kind: 0
+      amount: 180
+    - kind: 1
+      amount: 160
+    - kind: 2
+      amount: 0
+    - kind: 3
+      amount: 100
+    upgradeDuration: 7
+    maxHealth: 520
+    productionPerMinute:
+    - kind: 0
+      amount: 30
+    - kind: 1
+      amount: 14
+    trainingSpeedMultiplier: 1.15
+    towerDamage: 0
+    towerRange: 0
+    towerCooldown: 1
+    populationBonus: 10
+  - displayName: Hall III
+    upgradeCost:
+    - kind: 0
+      amount: 320
+    - kind: 1
+      amount: 280
+    - kind: 2
+      amount: 120
+    - kind: 3
+      amount: 220
+    upgradeDuration: 10
+    maxHealth: 760
+    productionPerMinute:
+    - kind: 0
+      amount: 48
+    - kind: 1
+      amount: 24
+    trainingSpeedMultiplier: 1.3
+    towerDamage: 0
+    towerRange: 0
+    towerCooldown: 1
+    populationBonus: 16

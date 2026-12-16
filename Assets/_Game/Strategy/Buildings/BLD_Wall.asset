@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11c9891f534db7d4c99bbbcd631b291b, type: 3}
+  m_Name: BLD_Wall
+  m_EditorClassIdentifier: 
+  buildingId: wall
+  displayName: Stone Wall
+  kind: 6
+  levels:
+  - displayName: Wall I
+    upgradeCost: []
+    upgradeDuration: 0
+    maxHealth: 520
+    productionPerMinute: []
+    trainingSpeedMultiplier: 1
+    towerDamage: 0
+    towerRange: 0
+    towerCooldown: 1
+    populationBonus: 0
+  - displayName: Wall II
+    upgradeCost:
+    - kind: 0
+      amount: 40
+    - kind: 1
+      amount: 80
+    - kind: 2
+      amount: 0
+    - kind: 3
+      amount: 110
+    upgradeDuration: 4
+    maxHealth: 850
+    productionPerMinute: []
+    trainingSpeedMultiplier: 1
+    towerDamage: 0
+    towerRange: 0
+    towerCooldown: 1
+    populationBonus: 0
+  - displayName: Wall III
+    upgradeCost:
+    - kind: 0
+      amount: 80
+    - kind: 1
+      amount: 120
+    - kind: 2
+      amount: 0
+    - kind: 3
+      amount: 200
+    upgradeDuration: 6
+    maxHealth: 1300
+    productionPerMinute: []
+    trainingSpeedMultiplier: 1
+    towerDamage: 0
+    towerRange: 0
+    towerCooldown: 1
+    populationBonus: 0
